@@ -1,0 +1,1 @@
+GlowCare არის Responsive ვებგვერდი, რომელიც შექმნილია HTML, CSS და JavaScript-ის გამოყენებით. პროექტში გამოყენებულია Google Fonts, Fetch API (async/await), Burger Menu, LocalStorage (Cookie Notification) და Responsive Design. მომხმარებლის მონაცემები მიიღება JSONPlaceholder API-დან, ხოლო გამოყენებული სურათები აღებულია Noreva-ს ოფიციალური ვებგვერდიდან სასწავლო მიზნებისთვის.
